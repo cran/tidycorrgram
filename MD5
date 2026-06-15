@@ -1,0 +1,12 @@
+50d2344b150e10dd462dacef5da26d4e *DESCRIPTION
+40dd37b4d68d99e9daaa199272586399 *LICENSE
+e37270174891ce6fb39d1fac54af0ec0 *NAMESPACE
+f00862f3a8690bce7a2443a2540759bf *NEWS.md
+48bf974fada8b762a5d64c324c4795d6 *R/corrgram-data.R
+1d9a903a6b74eee8a1db2476b7b2a00c *R/corrgram-plot.R
+ee3f511b489f85ac5295ea6bbd195d54 *README.md
+d38232c750e3f29710a892c73c7b86b5 *man/corrgram.Rd
+b8144c38032a06620a37343550779ffe *man/corrgram_data.Rd
+66a6792826ff0acb8edbd4ea8cdbf65b *man/corrgram_palette.Rd
+af510206ae20791a26f8bc65e1b4f81d *man/tidycorrgram-package.Rd
+e3d7aa55df3964c74db1240f2c0901c3 *tests/test-corrgram.R
